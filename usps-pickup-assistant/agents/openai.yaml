@@ -1,0 +1,4 @@
+version: 1
+display_name: USPS Pickup Assistant
+short_description: Schedule USPS pickups with saved defaults and browser autofill.
+default_prompt: Schedule a USPS pickup for me using my saved defaults, and stop right before final submission unless I explicitly tell you to submit it.
